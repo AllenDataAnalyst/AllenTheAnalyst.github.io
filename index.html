@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Allen Arorong | Data Analyst, Power BI, SQL & Automation</title>
-<meta name="description" content="Allen Arorong portfolio featuring professional analytics experience and hands-on projects in Power BI, SQL reporting, PostgreSQL, business intelligence, n8n, Vapi, APIs, and reporting automation.">
-<meta name="keywords" content="Power BI Developer, SQL Data Analyst, AI Automation Portfolio, PostgreSQL, n8n, Webhooks, Vapi, OpenAI, Business Intelligence, Reporting Automation">
+<title>Allen Arorong | Data Analytics, Automation &amp; Bookkeeping</title>
+<meta name="description" content="Allen Arorong portfolio featuring professional analytics experience and hands-on projects in Power BI, SQL reporting, PostgreSQL, business intelligence, n8n, Vapi, APIs, reporting automation, and simulated QuickBooks Online bookkeeping and financial reporting.">
+<meta name="keywords" content="Power BI Developer, SQL Data Analyst, AI Automation Portfolio, PostgreSQL, n8n, Webhooks, Vapi, OpenAI, Business Intelligence, Reporting Automation, QuickBooks Online, Bookkeeping, Financial Reporting">
 <meta name="author" content="Allen Arorong">
 
 <style>
@@ -22,7 +22,7 @@
 }
 
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
 
 body{
     margin:0;
@@ -794,6 +794,11 @@ footer{
     border-top:1px solid var(--border);
 }
 
+@media(max-width:1200px){
+    header{flex-direction:column;gap:14px;padding:16px 20px;}
+    nav{width:100%;overflow-x:auto;justify-content:flex-start;padding-bottom:4px;}
+}
+
 @media(max-width:850px){
     header{
         flex-direction:column;
@@ -894,6 +899,9 @@ footer{
         height:38px;
     }
 }
+.bookkeeping-preview-link{display:block;border-radius:14px;outline-offset:5px;transition:transform .2s,box-shadow .2s}.bookkeeping-preview-link:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(24,191,239,.15)}.bookkeeping-preview-link:focus-visible{outline:3px solid var(--accent)}@media(prefers-reduced-motion:reduce){.bookkeeping-preview-link{transition:none}.bookkeeping-preview-link:hover{transform:none}}
+.bookkeeping-invite{max-width:1180px;margin:30px auto 36px;padding:30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;background:linear-gradient(120deg,#12394d,#172c40 60%,#192338);border:1px solid #28748b;border-radius:18px;box-shadow:0 14px 32px #0003}.bookkeeping-invite .bk-invite-label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8ee7ff;font-weight:700;margin:0 0 10px}.bookkeeping-invite h3{font-size:28px;color:white;margin:0 0 12px;line-height:1.25}.bookkeeping-invite p{color:#d1e2ec;margin:0 0 18px;max-width:710px;line-height:1.75}.bk-invite-tags{display:flex;flex-wrap:wrap;gap:8px}.bk-invite-tags span{font-size:14px;color:#c1edfa;background:#173d51;border:1px solid #2c586b;border-radius:6px;padding:5px 9px}.bk-invite-action{display:flex;flex-direction:column;align-items:center;gap:12px}.bk-invite-action .btn{font-size:17px;padding:16px 24px;white-space:nowrap;box-shadow:0 8px 24px #0003}.bk-invite-action>span{font-size:13px;color:#b8d4e1;text-align:center}@media(max-width:850px){.bookkeeping-invite{grid-template-columns:1fr;padding:24px}.bk-invite-action{align-items:flex-start}.bk-invite-action>span{text-align:left}}@media(max-width:480px){.bk-invite-action,.bk-invite-action .btn{width:100%}.bk-invite-action .btn{text-align:center;white-space:normal}.bookkeeping-invite h3{font-size:25px}}
+
 </style>
 </head>
 
@@ -906,6 +914,7 @@ footer{
         <a href="#powerbi">Power BI</a>
         <a href="#sql">SQL</a>
         <a href="#automation">AI Automation</a>
+        <a href="#bookkeeping">Bookkeeping &amp; Financial Reporting</a>
         <a href="#additional-projects">Additional Projects</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -914,11 +923,13 @@ footer{
 
 <section class="hero">
     <h1>Data Analyst | Power BI, SQL & Automation</h1>
-    <div class="subtitle">Power BI • SQL • AI Automation • APIs • Business Intelligence</div>
+    <div class="subtitle">Power BI • SQL • AI Automation • Bookkeeping &amp; Financial Reporting</div>
     <p>
         I build dashboards, SQL reports, data validation solutions, and reporting workflows.
         I also develop practical AI automation projects that demonstrate how CRM, scheduling,
         knowledge management, and customer support processes can be automated.
+        My hands-on QuickBooks Online practice includes bookkeeping, reconciliations, and
+        month-end financial reporting through a simulated annual construction business project.
     </p>
 
     <div class="btns">
@@ -929,6 +940,8 @@ footer{
 
     <div class="tags">
         <span>Microsoft Certified Power BI Data Analyst</span>
+        <span>QuickBooks Online</span>
+        <span>Bookkeeping &amp; Financial Reporting</span>
         <span>Power BI</span>
         <span>SQL</span>
         <span>PostgreSQL</span>
@@ -974,8 +987,14 @@ footer{
             </div>
         </div>
 
+        <div class="card">
+            <h3>Bookkeeping &amp; Financial Reporting</h3>
+            <p>Hands-on QuickBooks Online practice in transaction categorization, bank and credit card reconciliations, payroll journal entries, and month-end financial reporting through a simulated annual construction business project.</p>
+            <div class="mini-tags">
+                <span>QuickBooks Online</span><span>Reconciliation</span><span>Financial Reports</span>
+            </div>
+            <a class="project-link" href="bookkeeping.html">Explore Bookkeeping Project</a>
         </div>
-
     </div>
 
     <div class="stats">
@@ -1401,6 +1420,51 @@ footer{
     </div>
 </section>
 
+<section id="bookkeeping">
+    <h2>Bookkeeping &amp; Financial Reporting</h2>
+    <p class="section-intro">
+        From recorded transactions to monthly financial reports. Explore my completed QuickBooks Online project,
+        including a narrated walkthrough, 12 months of reports, and an interactive Power BI financial dashboard.
+        A simulated annual project for a New York construction business.
+    </p>
+    <div class="stack"><span>Simulated Annual Project</span><span>QuickBooks Online</span><span>Certified: November 2026</span></div>
+    <div class="bookkeeping-invite"><div><p class="bk-invite-label">Go inside the completed project</p><h3>See the work. Explore the reports.</h3><p>Review my certification, watch the QuickBooks walkthrough, and explore Profit &amp; Loss, Balance Sheet, and Cash Flow reports for every month.</p><div class="bk-invite-tags"><span>Certification</span><span>Narrated walkthrough</span><span>36 monthly PDFs</span><span>Power BI dashboard</span></div></div><div class="bk-invite-action"><a class="btn" href="bookkeeping.html">Explore the Full Project</a><span>View the walkthrough and report library</span></div></div>
+    <div class="stats">
+        <div class="stat"><h3>1,000+</h3><p>Transactions recorded and reviewed</p></div>
+        <div class="stat"><h3>2 + 1</h3><p>Two bank accounts and one credit card account reconciled</p></div>
+        <div class="stat"><h3>12 Months</h3><p>Payroll journal entries recorded and reconciled</p></div>
+        <div class="stat"><h3>50+</h3><p>Accounts organized in the chart of accounts</p></div>
+    </div>
+    <div style="max-width:1180px;margin:36px auto 0;">
+        <h3 style="text-align:center;color:var(--accent);font-size:24px;">A Preview of the Reporting Work</h3>
+        <a class="bookkeeping-preview-link" href="bookkeeping.html" aria-label="Explore the bookkeeping project, certification, video and monthly reports">
+            <img src="images/Bookkeeping_Preview.png" alt="Illustrative financial report previews for a simulated QuickBooks Online bookkeeping project, including Profit and Loss, Balance Sheet, and Bank Reconciliation. Figures are sample data." width="1774" height="887" loading="lazy" style="display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--border);">
+        </a>
+        <p style="color:var(--soft);font-size:14px;text-align:center;">Illustrative preview only. Open the full project to see the original QuickBooks reports and completed-work walkthrough.</p>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <h3>Transaction Recording &amp; Reconciliation</h3>
+            <p>Recorded and categorized transactions, matched bank feed activity, investigated discrepancies, and completed bank and credit card reconciliations within the simulated project.</p>
+            <div class="mini-tags"><span>Bank Feeds</span><span>Categorization</span><span>Reconciliation</span></div>
+        </div>
+        <div class="card">
+            <h3>Month-End Financial Reporting</h3>
+            <p>Prepared Profit and Loss, Balance Sheet, and Statement of Cash Flows reports to present monthly performance, financial position, and cash movement.</p>
+            <div class="mini-tags"><span>Profit &amp; Loss</span><span>Balance Sheet</span><span>Cash Flow</span></div>
+        </div>
+        <div class="card">
+            <h3>Payroll Journals &amp; Supporting Records</h3>
+            <p>Entered 12 months of payroll journals using W-2, W-3, and Form 940 as supporting references. Practiced vendor information preparation using W-9 and Forms 1099-NEC/MISC, and reviewed invoice sales tax rates.</p>
+            <div class="mini-tags"><span>Payroll Journals</span><span>Vendor Records</span><span>Invoice Review</span></div>
+        </div>
+    </div>
+    <div class="btns">
+        <a class="btn" href="bookkeeping.html">Explore the Full Project</a>
+        <a class="btn secondary" href="#contact">Discuss Your Bookkeeping Needs</a>
+    </div>
+</section>
+
 <section id="additional-projects">
     <h2>Additional Analytics Projects</h2>
     <p class="section-intro">
@@ -1484,6 +1548,12 @@ footer{
             through future projects. My goal is to help businesses improve dashboards,
             automate repetitive work, and connect <strong>data analytics</strong> with practical <strong>AI automation</strong>.
         </p>
+        <p>
+            I also developed practical <strong>QuickBooks Online bookkeeping and financial reporting</strong>
+            skills through a <strong>simulated annual project for a New York construction business</strong>.
+            This practice covered more than 1,000 transactions, bank and credit card reconciliations,
+            payroll journal entries, chart of accounts organization, and month-end financial reports.
+        </p>
     </div>
 </section>
 
@@ -1500,13 +1570,14 @@ footer{
         <span>n8n</span><span>Zapier &amp; Make Transferable Skills</span><span>API Integration</span><span>OpenAI</span>
         <span>Vapi</span><span>REST APIs</span><span>Google Sheets</span><span>Airtable</span>
         <span>Git</span><span>Data Validation</span><span>Reporting Automation</span>
+        <span>QuickBooks Online</span>
     </div>
 </section>
 
 <section id="contact">
     <h2>Contact</h2>
     <p class="section-intro">
-        Open to Power BI dashboards, SQL reporting, dashboard support, and AI automation projects.
+        Open to Power BI dashboards, SQL reporting, dashboard support, AI automation, and bookkeeping and financial reporting support.
     </p>
 
     <div class="contact-grid">
@@ -1533,7 +1604,7 @@ footer{
 </section>
 
 <footer>
-    Allen Arorong • Data Analyst | Power BI, SQL & Automation
+    Allen Arorong • Power BI, SQL &amp; Automation • Bookkeeping &amp; Financial Reporting
 </footer>
 
 <script>
